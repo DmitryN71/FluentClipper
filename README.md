@@ -90,8 +90,7 @@ English or Russian. There is also a [forum thread on Ru.Board](https://forum.ru-
   box. The search box sits at the bottom of the window or, if you prefer, at the top, under the tabs; it
   can be hidden as well and shows up as soon as you start typing (Ctrl+F brings it with the calendar and
   the filter).
-- **Sorting** of Clips and Starred — by date, name, app, how often used or size, each tab its own
-  (right-click the tab).
+- **Sorting** of Clips and Starred – by date (newest or oldest first), name, app, how often used, or size, each tab its own (right-click the tab or use the filter button by the search box).
 - **Several clips at once** (Shift/Ctrl+click): paste them together, in the order you picked them, with
   a separator of your choice, with formatting and pictures where the target app takes them (Word,
   Outlook, web mail); delete, star or drag them.
@@ -117,13 +116,14 @@ English or Russian. There is also a [forum thread on Ru.Board](https://forum.ru-
   picture in the image viewer, files and folders by themselves.
 - **Pictures as files** (a picture's menu): **Paste as a file** pastes it as a PNG named by when it was
   copied, so a chat that takes one picture per name gets them all; **Save picture as…** saves it.
+- **Save to text file** (the clip's or tab's menu): exports selected text clips or the whole visible list of a tab to a UTF-8 `.txt` file (with optional numbering when **Row numbers** is enabled).
 - **Light and dark themes** in the Windows 11 style, with the Windows accent color or one of 48 Windows
   colors; changes of the Windows color and theme are picked up on the fly. Sharp at any display scale;
   text size in the list from 80 to 150% (Ctrl+mouse wheel over the list), big toolbar buttons for a
   large monitor. A more compact window if you like: without the Windows title bar, or without the
   title bar and the toolbar (its commands then go under "⋯" by the tabs); toolbar buttons that don't fit
   a narrow window go under "⋯" at its end. Dates in the list are short, with the month as a word or a
-  number, in your Windows regional format; rows can alternate colors. At the left of a row: the icon of
+  number, in your Windows regional format; rows can show sequential numbers on the left and alternate colors. At the left of a row: the icon of
   the clip's kind, of the app it was copied from, or both; a picture, or a copied picture file, can show
   itself there, shrunk to the height of the row. Settings are split into sections,
   like Windows 11 Settings, with a **search box** above them (Ctrl+F): words in any order, and a query
