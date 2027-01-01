@@ -106,7 +106,7 @@ English or Russian. There is also a [forum thread on Ru.Board](https://forum.ru-
   and dragged without its colors; fonts, sizes, bold and tables stay.
 - **Passwords are not recorded** — whatever password managers mark as secret is skipped. You can also
   list apps to record nothing from.
-- **Housekeeping** — delete clips older than N days, keep at most N clips, don't keep the history after
+- **Housekeeping** – delete clips older than N days, keep at most N clips, Trash tab for accidentally deleted clips and templates (with configurable retention, `Shift+Del` deletes immediately), don't keep the history after
   exit, clear the history (a toolbar button), delete repeats, compact the database.
 - **Reliability** — an SQLite database with integrity checks, a daily backup (the last 5 are kept),
   restore from a backup.
